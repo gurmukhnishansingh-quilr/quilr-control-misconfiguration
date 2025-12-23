@@ -1,0 +1,15 @@
+{
+  "allowed_modes": ["action", "monitor"],
+  "expected_json_objects": [
+    "actions",
+    "behavior",
+    "findings_config",
+    "posture",
+    "trigger_conditions",
+    "use_case"
+  ],
+  "expected_json_arrays": ["actions", "trigger_conditions"],
+  "required_non_empty_fields": ["slug", "version", "name", "findings_query"],
+  "tenant_match_fields": ["shortcode", "id", "name"],
+  "subscriber_match_fields": ["subscriberId"]
+}

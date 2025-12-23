@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "interval_minutes": 60,
+  "state_dir": "state",
+  "report_filename": "report-latest.json",
+  "webhook": {
+    "enabled": true,
+    "type": "slack",
+    "url": "https://hooks.slack.com/services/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",
+    "attach_report": false,
+    "slack_token": "",
+    "slack_channel": ""
+  }
+}
